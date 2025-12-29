@@ -1,0 +1,1 @@
+# frontend-next.js-ai-humanizer
